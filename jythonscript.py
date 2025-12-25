@@ -10,7 +10,7 @@ FileSaver = jimport('ij.io.FileSaver')
 OpenDialog = jimport('ij.io.OpenDialog')
 
 
-# use this in imagej editor
+# use this when in imagej editor
 # from ij import IJ
 # from ij.io import FileSaver
 # from ij.io import OpenDialog
@@ -41,3 +41,6 @@ IJ.run(imp, 'Analyze Particles...', 'display'); #analyze particles
 save_string = directory + 'results_random_circles.csv'
 #save results table
 IJ.saveAs('Results', save_string)
+
+#sdflksdflkjsldfjs
+print('Results saved to: ' + save_string)
