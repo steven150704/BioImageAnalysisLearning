@@ -41,6 +41,3 @@ IJ.run(imp, 'Analyze Particles...', 'display'); #analyze particles
 save_string = directory + 'results_random_circles.csv'
 #save results table
 IJ.saveAs('Results', save_string)
-
-#sdflksdflkjsldfjs
-print('Results saved to: ' + save_string)
